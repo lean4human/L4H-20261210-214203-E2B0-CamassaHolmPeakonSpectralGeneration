@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The single-peak case belongs to the domain. Zero peaks are outside the paper’s peakon setup.",
+      "clause": "positive-peak-count",
+      "conclusion": "The spectral generation claim is required at each such peak count.",
+      "definitions": "The natural number is the number of positions, momenta, and spectral generators in the problem.",
+      "dependencies": "The natural index later fixes the finite index set for positions, momenta, and spectral variables.",
+      "hypotheses": "The assumption that the dimension is positive is exactly the condition that there is at least one peak.",
+      "nonvacuity": "The positive quantifier includes the three- and four-peak examples described in Section 5.3.",
+      "quantifiers": "The universal quantifier ranges over every positive natural number of peaks.",
+      "scope_and_credit": "General peak count is requested by Bolsinov, Konyaev, and Matveev in the final sentence of Problem 36.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Strict inequalities exclude position collisions. Each fiber includes zero momentum and momenta of arbitrary sign.",
+      "clause": "ordered-chamber",
+      "conclusion": "The identity and the first-integral condition are both taken on the entire cotangent bundle over the same chamber.",
+      "definitions": "Strict monotonicity of the position tuple gives the strictly ordered chamber of equation (34).",
+      "dependencies": "The chamber is open in the real position space, which permits the derivatives used below at every allowed point.",
+      "hypotheses": "The chamber predicate restricts the first component in each subsequent pointwise condition. The second component ranges over all real tuples.",
+      "nonvacuity": "Mapping each position index to its real index value gives a point in the chamber in every positive dimension.",
+      "quantifiers": "For each peak count the phase type has one real position and one real momentum for every index.",
+      "scope_and_credit": "Section 5.3 of Bolsinov, Konyaev, and Matveev introduces the ordered chamber immediately before equation (34).",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For equal indices the absolute difference vanishes and the coefficient is one. The diagonal terms remain in the sum.",
+      "clause": "geodesic-hamiltonian",
+      "conclusion": "This is the Hamiltonian used as the second input of the bracket that tests whether a polynomial is a first integral.",
+      "definitions": "The factor one half multiplies the quadratic momentum sum with inverse-metric entries given by the exponential of the negative absolute position difference.",
+      "dependencies": "Finite summation, absolute value, and the real exponential implement equation (34). Off-diagonal signs of position differences are fixed locally on the chamber.",
+      "hypotheses": "The chamber condition supplies distinct ordered positions for different indices, and the Hamiltonian takes arbitrary real momentum components.",
+      "nonvacuity": "An allowed tuple with only one momentum component equal to one gives Hamiltonian one half.",
+      "quantifiers": "Both indices of the Hamiltonian sum range independently over the full finite index set at each phase point.",
+      "scope_and_credit": "The metric and the Hamiltonian come from equation (34) of the external source. They fix the flow whose polynomial first integrals are sought.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The constant coefficient is one because the matrix at zero indeterminate is the identity. It is accounted for by constant polynomials.",
+      "clause": "spectral-coefficients",
+      "conclusion": "The coefficient of the indicated indeterminate power is the spectral invariant used in the generating family.",
+      "definitions": "The determinant is computed over real polynomials in a formal indeterminate. Each linear matrix entry uses the column momentum and the exponential with half the negative absolute position difference.",
+      "dependencies": "The Lean determinant and coefficient extraction match equation (36). The paragraph after equation (35) gives the nonsymmetric matrix and its polynomial extension.",
+      "hypotheses": "The formula is polynomial in all real momenta. Positivity is used in the source for conjugacy with its symmetric representative.",
+      "nonvacuity": "The coefficient of degree one is the sum of all momenta and takes nonzero values on allowed phase points.",
+      "quantifiers": "Each matrix entry uses two chamber indices and each coefficient is extracted at its natural index. Evaluation later uses indices from one through the peak count.",
+      "scope_and_credit": "The external source attributes the classical matrix and spectral family to Camassa and Holm. Problem 36 asks whether that family generates all polynomial integrals.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The empty support represents the zero function and the zero multi-index represents position-dependent degree-zero terms.",
+      "clause": "smooth-momentum-polynomials",
+      "conclusion": "The resulting function is the arbitrary polynomial tested by the first-integral hypothesis and represented by the spectral family in the conclusion.",
+      "definitions": "The product of each momentum entry to its prescribed natural power is the corresponding monomial, multiplied by its position coefficient before finite summation.",
+      "dependencies": "The coefficient functions are represented on the ambient position space. An interior chamber point has a neighborhood in the chamber, so exterior values do not affect its derivatives.",
+      "hypotheses": "Every active coefficient is continuously differentiable on the chamber at every finite order. On the open chamber this is the smoothness required in the manuscript.",
+      "nonvacuity": "Finitely supported sums include the constant function one and the sum of the momentum components.",
+      "quantifiers": "The target quantifies over every finite set of natural multi-indices and every choice of real-valued coefficient functions indexed by those multi-indices.",
+      "scope_and_credit": "This realizes the polynomial first integrals queried in Problem 36. The source explains their relation to homogeneous Killing tensors at the start of Section 9.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The diagonal metric entry is constant and the off-diagonal position differences are nonzero in the chamber. The derivatives are taken at interior points, including above zero momentum.",
+      "clause": "canonical-poisson-bracket",
+      "conclusion": "A vanishing bracket with the Hamiltonian expresses conservation along its geodesic flow on the chamber.",
+      "definitions": "Fréchet derivatives in the position and momentum coordinate directions give the partial derivatives in the manuscript. The position derivative of the first function times the momentum derivative of the second comes first.",
+      "dependencies": "The coordinate vectors select one position or momentum partial derivative at a time. The finite sum is the usual canonical coordinate formula.",
+      "hypotheses": "The coefficient smoothness and the Hamiltonian formula give differentiability at every allowed phase point. The zero-bracket condition is the first-integral hypothesis.",
+      "nonvacuity": "Constant functions satisfy the condition. The source supplies the commuting spectral first integrals as further instances.",
+      "quantifiers": "The expression sums over every coordinate pair and is required to vanish at every phase point with position in the chamber.",
+      "scope_and_credit": "Equation (34) fixes the flow, and the paragraph after equation (36) describes its commuting integrals. The bracket spells out the first-integral requirement of Problem 36.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Constants are represented by constant polynomials, and finite supports allow arbitrarily high degrees. The identity spans each entire momentum fiber including zero momentum.",
+      "clause": "generation-and-grading",
+      "conclusion": "The target asserts that every polynomial first integral is in the generated algebra. The known commuting spectral integrals give the reverse inclusion, and their degrees give the weights of the generators.",
+      "definitions": "A multivariate polynomial over the reals uses one variable per positive-degree spectral coefficient, with variable indices shifted by one from the finite index type.",
+      "dependencies": "The evaluation uses the coefficients of the determinant previously defined. For a quadratic Hamiltonian the bracket raises homogeneous momentum degree by one, so the polynomial formulation also tests each homogeneous degree.",
+      "hypotheses": "The representation is required under the smooth-coefficient polynomial and global first-integral hypotheses. The statement has no assumptions restricting degree or translation behavior.",
+      "nonvacuity": "The source identifies the spectral generators themselves as homogeneous polynomial integrals, and each is represented by its coordinate variable.",
+      "quantifiers": "For each positive peak count and each qualifying polynomial integral, a single real polynomial must work at every chamber phase point.",
+      "scope_and_credit": "Bolsinov, Konyaev, and Matveev ask the generation question in Problem 36. Their extra Killing tensor formulation is the negation, using the homogeneous correspondence in Section 9.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Degree zero is included and the support may contain monomials of several degrees. The hypotheses allow the full four-peak cubic class.",
+      "clause": "all-momentum-degrees",
+      "conclusion": "The universal representation statement applies to each homogeneous degree, and a finite sum of such components is handled by the same polynomial formulation.",
+      "definitions": "The degree of each monomial is the sum of its momentum exponents. The manuscript identifies a homogeneous first integral with a Killing tensor of the same rank.",
+      "dependencies": "Natural multi-indices and finite products encode momentum monomials. The homogeneous Killing tensor correspondence is stated at the opening of Section 9 of the source.",
+      "hypotheses": "The bracket vanishes for the full polynomial. Since the Hamiltonian is homogeneous of degree two in momentum, each homogeneous component separately has vanishing bracket.",
+      "nonvacuity": "The first spectral coefficient is a homogeneous integral of degree one. The source gives a degree equal to its index for every spectral coefficient.",
+      "quantifiers": "The finite support is arbitrary and its multi-indices have no common prescribed bound across the quantified supports.",
+      "scope_and_credit": "Problem 36 explicitly includes higher degrees. The low-degree computations reported after the question give background for particular cases.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "15d90971ac874e9c171b2ff5b949f8208c583d8d3d30362e662a4661602dfb2f",
+  "repository": "lean4human/L4H-20261210-214203-E2B0-CamassaHolmPeakonSpectralGeneration",
+  "reviewer_operation": "site-review-HzAJxMuWZBHWPTdpS9xuBTRbEPnje7T1KYEUYmzZ_7w",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Problem 36 expressly asks whether the spectral coefficients generate every polynomial first integral of the peakon metric, including all peak counts and higher degrees. Equations (34) to (36) fix the chamber, Hamiltonian, and spectral family with its extension to unrestricted momenta. Section 9 identifies Killing tensors with homogeneous polynomial geodesic integrals. The frozen clauses cover the smooth coefficients, global bracket condition, arbitrary finite degree, and the existence of a single representing polynomial. The reverse inclusion is the known spectral first-integral property given immediately after equation (36). The full-algebra classification if generation fails remains an additional task raised by the opening sentence of Problem 36. Remark 5.2 poses a separate question about two peakon reductions.",
+  "source_digest": "4e9af598724198a30031db97cb40a384de8cc733dd309f30d866274d661f4261",
+  "target_id": "proposition"
+}
