@@ -24,6 +24,30 @@
           "value": "判定已知谱不变量是否生成任意峰数、任意动量次数的全部多项式守恒量。"
         }
       },
+      "review": {
+        "boundary_cases": "The target includes one peak, constant and zero polynomials, and zero or mixed-sign momenta. The strict chamber excludes the position collisions where the displayed Riemannian metric formulation does not apply.",
+        "correspondence": {
+          "conclusion": "For each such integral there is one multivariate polynomial with constant real coefficients whose evaluation in the spectral generators agrees with the integral throughout the chamber cotangent bundle.",
+          "correspondence": "The paper supplies the inclusion of the spectral algebra in the first-integral algebra. The Lean proposition states the other inclusion. Momentum homogeneity gives the grading, so the arbitrary finite polynomial statement also covers each homogeneous degree.",
+          "definitions": "The source uses equation (34) for the geodesic Hamiltonian and equation (36) for the spectral coefficients. The classical matrix described between equations (35) and (36) supplies their extension to all real momenta. A polynomial first integral is a finite polynomial in momentum with smooth coefficients in position and vanishing canonical Poisson bracket with the Hamiltonian.",
+          "hypotheses": "The peak count is positive, positions lie in the strictly ordered chamber, momenta are arbitrary reals, the finitely many active coefficients are smooth on the chamber, and the bracket vanishes at every chamber phase point.",
+          "reviewer": "site-review-HzAJxMuWZBHWPTdpS9xuBTRbEPnje7T1KYEUYmzZ_7w",
+          "scope": "The registered proposition is the affirmative answer to the explicit spectral generation question. Its negation asserts the existence of an extra polynomial first integral. A description of the full algebra in the event of a negative answer and the separate question in Remark 5.2 are outside this proposition.",
+          "source_statement": "The 2026 paper of Bolsinov, Konyaev, and Matveev asks in Section 5.3, Problem 36, whether every polynomial first integral of the peakon metric is a polynomial in its spectral invariants, for general peak count and higher degrees."
+        },
+        "dependencies": "The target imports Mathlib and uses real exponentials, strict monotonicity, smoothness on an open set, Fréchet derivatives, a polynomial-matrix determinant, and multivariate polynomial evaluation. The manuscript uses the known spectral first integrals for the reverse inclusion.",
+        "domains": "Positions are strictly increasing real tuples and momenta are unrestricted real tuples of the same positive length. The assertion is global on the chamber cotangent bundle.",
+        "evidence": {
+          "audit_sha256": "3f93281b272aa2809b9d0ec80a83464a5cdb0d8382a4449eeb8bf59c38be9f5f",
+          "owner_pull_request": 1,
+          "proposal_sha256": "15d90971ac874e9c171b2ff5b949f8208c583d8d3d30362e662a4661602dfb2f"
+        },
+        "nonvacuity": "Every positive peak count has a strictly increasing real position tuple and arbitrary real momenta above it. The constant functions and the classical spectral integrals are polynomial first integrals on this domain.",
+        "preparer": "site-publication-80c6221faef44f27cb71b0dc6b673bfc6015ece8",
+        "reviewer": "site-review-HzAJxMuWZBHWPTdpS9xuBTRbEPnje7T1KYEUYmzZ_7w",
+        "source_sha256": "4e9af598724198a30031db97cb40a384de8cc733dd309f30d866274d661f4261",
+        "target_digest": "fee954c402d1bc5ab91d5cb30353485fc8006a800ff21727f8251c1525bc9ef7"
+      },
       "source": {
         "authors": [
           "Alexey V. Bolsinov",
@@ -36,7 +60,7 @@
         "revision": "80c6221faef44f27cb71b0dc6b673bfc6015ece8",
         "sha256": "4e9af598724198a30031db97cb40a384de8cc733dd309f30d866274d661f4261"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "fee954c402d1bc5ab91d5cb30353485fc8006a800ff21727f8251c1525bc9ef7"
     }
   }
